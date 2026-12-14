@@ -18,3 +18,6 @@ By using this tool you agree to the [YouTube Terms of Service](https://www.youtu
 
 ## Contact
 Open an issue at https://github.com/LucasGitDev/youtube-uploader-site/issues
+
+## TikTok
+The tool also uses TikTok's Content Posting API to send the developer's own videos to their own TikTok inbox as drafts. It accesses only basic profile info (user.info.basic) and video upload (video.upload). TikTok tokens are stored only on the developer's computer and are not shared. Access can be revoked in the TikTok app settings. See the [TikTok Privacy Policy](https://www.tiktok.com/legal/privacy-policy).
